@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PromptPantry — Free AI Prompts That Actually Work</title>
+<meta name="description" content="A free, searchable library of 35+ copy-ready AI prompts for art, writing, coding, business and social media. One click to copy, premium curated packs on Ko-fi.">
+<meta property="og:title" content="PromptPantry — Free AI Prompts That Actually Work">
+<meta property="og:description" content="Search, copy and use quality AI prompts for art, writing, coding, business and social media. Free forever, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://oddjack0.github.io/promptpantry/">
+<meta name="theme-color" content="#2b1a12">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#library">Skip to prompt library</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <p class="logo" aria-label="PromptPantry home">🧺 Prompt<span>Pantry</span></p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#library">Library</a></li>
+        <li><a href="#premium">Premium Packs</a></li>
+        <li><a href="#guide">How to Use</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Good prompts, stocked and ready.</h1>
+      <p class="lede">PromptPantry is a free library of copy-ready AI prompts — written, tested and organized so you spend your time creating, not prompt-wrangling. Pick a category, click copy, paste into your favorite AI tool, and fill in the [brackets].</p>
+      <p class="hero-stat"><strong id="hero-count">35 prompts</strong> · 5 categories · free forever · no signup</p>
+    </div>
+  </section>
+
+  <section id="library" class="library" aria-label="Prompt library">
+    <div class="wrap">
+      <h2 class="visually-hidden">Prompt library</h2>
+
+      <div class="controls">
+        <div class="search-box">
+          <label for="search">Search prompts</label>
+          <input type="search" id="search" name="search" placeholder="Try “sticker”, “debug”, “email”…" autocomplete="off">
+        </div>
+        <div class="pills" role="group" aria-label="Filter by category" id="pills">
+          <button type="button" class="pill is-active" data-category="All" aria-pressed="true">All</button>
+          <button type="button" class="pill" data-category="AI Art" aria-pressed="false">AI Art</button>
+          <button type="button" class="pill" data-category="Writing" aria-pressed="false">Writing</button>
+          <button type="button" class="pill" data-category="Coding" aria-pressed="false">Coding</button>
+          <button type="button" class="pill" data-category="Business" aria-pressed="false">Business</button>
+          <button type="button" class="pill" data-category="Social Media" aria-pressed="false">Social Media</button>
+        </div>
+      </div>
+
+      <p class="count" id="count" aria-live="polite">Showing 35 of 35 prompts</p>
+
+      <div class="grid" id="grid" aria-label="Prompt results"></div>
+      <p class="empty" id="empty" hidden>No prompts match that search yet. Try a shorter word — or browse a category above.</p>
+    </div>
+  </section>
+
+  <section id="premium" class="premium">
+    <div class="wrap premium-inner">
+      <div>
+        <h2>Premium packs: the deep pantry</h2>
+        <p>The free library is the tasting shelf. The premium packs on Ko-fi are the full stockroom: bigger, themed collections of prompts that have been run, refined and organized by workflow — with worked examples, variations for different tools, and notes on which settings and follow-ups get the best results.</p>
+        <ul class="pack-points">
+          <li><strong>AI Art Mega Pack</strong> — character, sticker, pattern and product-mockup systems with style locks.</li>
+          <li><strong>Creator Content Pack</strong> — a month of social posts, hooks, captions and repurposing chains.</li>
+          <li><strong>Small Business Pack</strong> — listings, emails, ads and customer replies that sound like you, not a robot.</li>
+        </ul>
+      </div>
+      <div class="premium-cta">
+        <p class="price-note">Packs from $4.99 · instant download</p>
+        <a class="btn btn-big" href="https://ko-fi.com/oddjack/shop" rel="noopener">Browse premium packs on Ko-fi</a>
+        <p class="fineprint">One-time payment. Yours to keep, reuse and remix in your own projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="guide">
+    <div class="wrap">
+      <h2>How to use a prompt (60-second guide)</h2>
+      <ol class="steps">
+        <li><strong>Copy it.</strong> Hit the Copy button on any card — the whole prompt, brackets and all, goes to your clipboard.</li>
+        <li><strong>Fill the [BRACKETS].</strong> Anything in square brackets is a variable: swap in your subject, audience, tone or product. More specific input means dramatically better output.</li>
+        <li><strong>Paste and run.</strong> Drop it into ChatGPT, Claude, Gemini, your image generator — whichever tool fits the job.</li>
+        <li><strong>Iterate once.</strong> Treat the first answer as a draft. Follow up with “make it shorter”, “give me 3 variations” or “keep the structure, change the tone to [TONE]” — one refinement round usually lands it.</li>
+        <li><strong>Save your winners.</strong> When a filled-in prompt works, save your version. That’s how a personal prompt library — your real competitive edge — gets built.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <h2>FAQ</h2>
+      <details>
+        <summary>Are these prompts really free?</summary>
+        <p>Yes. Every prompt in the library is free to copy and use, including in commercial projects. The premium packs on Ko-fi are larger, tested collections for people who want depth without doing the curation themselves.</p>
+      </details>
+      <details>
+        <summary>Which AI tools do they work with?</summary>
+        <p>All of them. The writing, coding, business and social prompts work in any chat AI (ChatGPT, Claude, Gemini and others). The AI Art prompts are written for image generators like Midjourney, DALL·E, Ideogram, Leonardo and Stable Diffusion — the bracketed style and lighting variables carry across tools.</p>
+      </details>
+      <details>
+        <summary>What do the [BRACKETS] mean?</summary>
+        <p>They mark the parts you customize: a subject, a tone, an audience, a product. Replace the whole bracket, including the brackets themselves, with your own words before you run the prompt.</p>
+      </details>
+      <details>
+        <summary>Can I use the output commercially?</summary>
+        <p>The prompts themselves, yes — use the results in your products, listings and content. What you can do with a specific AI tool’s output also depends on that tool’s own terms, so check the plan you’re on if you’re selling at scale.</p>
+      </details>
+      <details>
+        <summary>How is a premium pack different from the free library?</summary>
+        <p>Size, sequencing and polish. Packs group prompts into complete workflows (for example: idea → hook → post → caption → repurpose), include filled-in examples, tool-specific variations, and the follow-up prompts that turn a first draft into a finished result.</p>
+      </details>
+      <details>
+        <summary>Will more prompts be added?</summary>
+        <p>Yes — the library grows in batches, and each addition is tested before it’s shelved. Categories with the most saves and copies get stocked deeper first.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>PromptPantry</strong> — free AI prompts, stocked fresh. Premium packs on <a href="https://ko-fi.com/oddjack/shop" rel="noopener">Ko-fi</a>.</p>
+    <p class="fineprint">All prompts free to use. Made with care — and a lot of copy buttons.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
